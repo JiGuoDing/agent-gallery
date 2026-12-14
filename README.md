@@ -25,7 +25,6 @@ agent-gallery/
 ├── golden-gate-bridge/
 │   ├── index.html                 # 金门大桥单文件场景
 │   └── README.md                  # 操作、技术与验证说明
-├── .github/workflows/pages.yml    # 推送到 main 自动发布 Pages
 ├── LICENSE
 └── README.md
 ~~~
@@ -37,7 +36,7 @@ agent-gallery/
 1. **做一个独立入口。** 新建 `<slug>/index.html`，保证它只靠自身就能打开；若用了外部资源，一并放进该目录并改用相对路径。
 2. **写一句说明。** 建议补充 `<slug>/README.md`，记录操作方式、依赖和已知限制。
 3. **在首页加卡片。** 复制 `index.html` 里 `<article class="card">` 的结构，修改标题、描述、标签和链接；海报可以直接用 CSS/SVG，不依赖截图。
-4. **推送。** 提交到 `main`，`.github/workflows/pages.yml` 会自动部署到 Pages。
+4. **推送。** 提交到 `main`，GitHub Pages（main 分支根目录）会重新发布。
 
 约定：
 
