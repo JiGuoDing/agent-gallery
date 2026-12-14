@@ -12,6 +12,7 @@
 | # | 作品 | 类型 | 入口 |
 | --- | --- | --- | --- |
 | 01 | 金门大桥 · Golden Gate 3D | Three.js / WebGL / 单文件 | [在线](https://jiguoding.github.io/agent-gallery/golden-gate-bridge/) · [说明](golden-gate-bridge/README.md) |
+| 02 | 栖霞山 · Qixia Shan 3D | Three.js / WebGL / 单文件 | [在线](https://jiguoding.github.io/agent-gallery/qixia-shan/) · [说明](qixia-shan/README.md) |
 
 更多作品会继续加入。默认一屏一个，慢慢增加。
 
